@@ -1,0 +1,262 @@
+{
+  "schema_version": 1,
+  "diagram_type": "architecture",
+  "meta": {
+    "title": "matiasgaleano.dev · arquitectura del sistema",
+    "locale": "es",
+    "output": "rendered/portfolio-architecture.es.html",
+    "quality_profile": "showcase",
+    "feedback_links": false
+  },
+  "layout": {
+    "mode": "auto"
+  },
+  "components": [
+    {
+      "id": "site",
+      "type": "frontend",
+      "label": "Sitio Angular",
+      "sublabel": "Firebase Hosting"
+    },
+    {
+      "id": "gha",
+      "type": "external",
+      "label": "GitHub Actions",
+      "sublabel": "Publicación diaria",
+      "detail": "Corre en cada integración a main y una vez por día para los posts programados."
+    },
+    {
+      "id": "cf",
+      "type": "cloud",
+      "label": "Cloudflare",
+      "sublabel": "Proxy de la API",
+      "icon": "gateway"
+    },
+    {
+      "id": "gw",
+      "type": "backend",
+      "label": "API Gateway",
+      "sublabel": "HTTP API",
+      "icon": "gateway"
+    },
+    {
+      "id": "api",
+      "type": "backend",
+      "label": "api",
+      "sublabel": "Salud, contacto, suscripciones"
+    },
+    {
+      "id": "chat",
+      "type": "backend",
+      "label": "chat",
+      "sublabel": "Preguntas y respuestas",
+      "detail": "Las preguntas frecuentes se responden sin IA. El resto pasa por OpenAI si la sesión, el origen y el presupuesto diario lo permiten."
+    },
+    {
+      "id": "release",
+      "type": "backend",
+      "label": "Procesa la release",
+      "sublabel": "process-release"
+    },
+    {
+      "id": "og",
+      "type": "backend",
+      "label": "Imagen Open Graph",
+      "sublabel": "generate-og"
+    },
+    {
+      "id": "notify",
+      "type": "backend",
+      "label": "Aviso a suscriptores",
+      "sublabel": "notify-post"
+    },
+    {
+      "id": "knowledge",
+      "type": "backend",
+      "label": "Conocimiento del chat",
+      "sublabel": "publish-chat-knowledge"
+    },
+    {
+      "id": "ddb",
+      "type": "database",
+      "label": "DynamoDB",
+      "sublabel": "Cuotas, presupuesto IA, envíos"
+    },
+    {
+      "id": "r2",
+      "type": "database",
+      "label": "Cloudflare R2",
+      "sublabel": "Media y suscriptores",
+      "icon": "bucket",
+      "detail": "Bucket de media: imágenes Open Graph, conocimiento del chat y estado editorial. Bucket privado: suscriptores."
+    },
+    {
+      "id": "ssm",
+      "type": "security",
+      "label": "SSM Parameter Store",
+      "sublabel": "Configuración sensible",
+      "icon": "key",
+      "detail": "Un parámetro SecureString por responsabilidad, cargado desde secrets de GitHub Actions."
+    },
+    {
+      "id": "resend",
+      "type": "external",
+      "label": "Resend",
+      "sublabel": "Correo",
+      "icon": "mail"
+    },
+    {
+      "id": "openai",
+      "type": "external",
+      "label": "OpenAI",
+      "sublabel": "Respuestas generadas",
+      "icon": "ai"
+    }
+  ],
+  "connections": [
+    {
+      "id": "req",
+      "from": "site",
+      "to": "cf",
+      "label": "Contacto, chat, suscripciones",
+      "variant": "emphasis"
+    },
+    {
+      "id": "proxy",
+      "from": "cf",
+      "to": "gw",
+      "label": "Reenvía",
+      "variant": "emphasis"
+    },
+    {
+      "id": "general",
+      "from": "gw",
+      "to": "api",
+      "label": "Rutas generales"
+    },
+    {
+      "id": "chatr",
+      "from": "gw",
+      "to": "chat",
+      "label": "Rutas del chat",
+      "variant": "emphasis"
+    },
+    {
+      "id": "quota",
+      "from": "api",
+      "to": "ddb",
+      "label": "Cuotas"
+    },
+    {
+      "id": "budget",
+      "from": "chat",
+      "to": "ddb",
+      "label": "Cuotas y presupuesto"
+    },
+    {
+      "id": "mail",
+      "from": "api",
+      "to": "resend",
+      "label": "Correo de contacto"
+    },
+    {
+      "id": "subs",
+      "from": "api",
+      "to": "r2",
+      "label": "Suscripciones"
+    },
+    {
+      "id": "readk",
+      "from": "chat",
+      "to": "r2",
+      "label": "Lee conocimiento"
+    },
+    {
+      "id": "gen",
+      "from": "chat",
+      "to": "openai",
+      "label": "Pide respuesta",
+      "variant": "emphasis"
+    },
+    {
+      "id": "deploy",
+      "from": "gha",
+      "to": "site",
+      "label": "Deploy"
+    },
+    {
+      "id": "inv",
+      "from": "gha",
+      "to": "release",
+      "label": "Invoca",
+      "variant": "emphasis"
+    },
+    {
+      "id": "inv2",
+      "from": "gha",
+      "to": "knowledge",
+      "label": "Invoca después"
+    },
+    {
+      "id": "ogi",
+      "from": "release",
+      "to": "og",
+      "label": "Invoca"
+    },
+    {
+      "id": "notifyi",
+      "from": "release",
+      "to": "notify",
+      "label": "Invoca"
+    },
+    {
+      "id": "saveog",
+      "from": "og",
+      "to": "r2",
+      "label": "Guarda imagen"
+    },
+    {
+      "id": "send",
+      "from": "notify",
+      "to": "resend",
+      "label": "Envía aviso"
+    },
+    {
+      "id": "ledger",
+      "from": "notify",
+      "to": "ddb",
+      "label": "Registra envío"
+    },
+    {
+      "id": "pub",
+      "from": "knowledge",
+      "to": "r2",
+      "label": "Publica"
+    }
+  ],
+  "cards": [
+    {
+      "dot": "cyan",
+      "title": "Visitantes",
+      "items": [
+        "El sitio se sirve estático desde Firebase Hosting.",
+        "Contacto, chat y suscripciones van a api.matiasgaleano.dev a través de Cloudflare."
+      ]
+    },
+    {
+      "dot": "emerald",
+      "title": "Publicación",
+      "items": [
+        "Después del deploy, el workflow invoca process-release y publish-chat-knowledge.",
+        "Cada envío queda registrado en DynamoDB para no repetir correos."
+      ]
+    },
+    {
+      "dot": "slate",
+      "title": "Fuera del recorrido activo",
+      "items": [
+        "portfolio-api (NestJS) y portfolio-cloud (AWS SAM) se conservan como referencia y recuperación."
+      ]
+    }
+  ]
+}

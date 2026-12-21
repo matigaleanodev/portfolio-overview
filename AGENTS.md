@@ -8,7 +8,7 @@ Si existe un workspace con AGENTS.md en los directorios padre, leerlo explícita
 
 - Repositorio de documentación de arquitectura; no contiene el runtime del producto.
 - README presenta el producto, sus funcionalidades y los repositorios; docs/architecture desarrolla componentes, flujos e infraestructura.
-- diagrams/ contiene el diagrama en SVG, uno por idioma; cada SVG es su propia fuente editable.
+- diagrams/ contiene las fuentes JSON de Archify (una por idioma) y sus SVG claro y oscuro en diagrams/rendered/.
 - Confirmar contratos en los repositorios de implementación antes de cambiar relaciones.
 - Conservar nombres de componentes y límites de ownership coherentes con código.
 
@@ -16,7 +16,8 @@ Si existe un workspace con AGENTS.md en los directorios padre, leerlo explícita
 
 - Mantener alineadas las versiones inglés/español de documentación técnica.
 - Verificar enlaces Markdown locales después de mover o renombrar archivos.
-- Mantener alineados los dos SVG cuando cambie un componente o una relación.
+- Mantener alineadas las dos fuentes JSON y regenerar los cuatro SVG con Archify cuando cambie un componente o una relación (comandos en diagrams/README).
+- No regenerar diagramas por una edición de texto que no modifica su contenido.
 - No hay build/test de aplicación: verificar enlaces y el render de los SVG en GitHub.
 
 ## Restricciones

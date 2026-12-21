@@ -6,7 +6,10 @@ Documentación del sistema de [matiasgaleano.dev](https://matiasgaleano.dev): mi
 
 [Sitio](https://matiasgaleano.dev) · [Blog](https://matiasgaleano.dev/blog) · [RSS](https://matiasgaleano.dev/rss.xml) · [Arquitectura](docs/architecture.es.md)
 
-[![Arquitectura del sistema de matiasgaleano.dev](diagrams/portfolio-architecture.es.svg)](docs/architecture.es.md)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="diagrams/rendered/portfolio-architecture.es-dark.svg">
+  <img alt="Arquitectura del sistema de matiasgaleano.dev" src="diagrams/rendered/portfolio-architecture.es-light.svg">
+</picture>
 
 ## Qué hace
 

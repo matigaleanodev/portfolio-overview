@@ -4,7 +4,10 @@
 
 matiasgaleano.dev is a static-first site. Pages, posts and project content are generated at build time and served as static files. A serverless API on AWS handles what needs a server: contact, chat and subscriptions. Editorial functions run after each publication.
 
-![matiasgaleano.dev system architecture](../diagrams/portfolio-architecture.en.svg)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="../diagrams/rendered/portfolio-architecture.en-dark.svg">
+  <img alt="matiasgaleano.dev system architecture" src="../diagrams/rendered/portfolio-architecture.en-light.svg">
+</picture>
 
 ## Components
 
@@ -60,4 +63,4 @@ Configuration, delivery and recovery are documented in [`portfolio-api-cloud`](h
 
 ## Diagram
 
-The SVG files in [`diagrams/`](../diagrams) are the editable sources of the diagram, one per language. Update both when a component or relationship changes.
+The diagram is generated with [Archify](https://github.com/tt-a1i/archify) from one JSON source per language, with light and dark versions. Sources and regeneration are described in [Diagram sources](../diagrams/README.md).

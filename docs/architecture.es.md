@@ -4,7 +4,10 @@
 
 matiasgaleano.dev es un sitio static-first. Las páginas, los posts y las fichas de proyectos se generan en el build y se sirven como archivos estáticos. Una API serverless en AWS atiende lo que necesita servidor: contacto, chat y suscripciones. Las funciones editoriales corren después de cada publicación.
 
-![Arquitectura del sistema de matiasgaleano.dev](../diagrams/portfolio-architecture.es.svg)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="../diagrams/rendered/portfolio-architecture.es-dark.svg">
+  <img alt="Arquitectura del sistema de matiasgaleano.dev" src="../diagrams/rendered/portfolio-architecture.es-light.svg">
+</picture>
 
 ## Componentes
 
@@ -60,4 +63,4 @@ La configuración, la entrega y la recuperación están documentadas en [`portfo
 
 ## Diagrama
 
-Los archivos SVG de [`diagrams/`](../diagrams) son las fuentes editables del diagrama, uno por idioma. Actualizá los dos cuando cambie un componente o una relación.
+El diagrama se genera con [Archify](https://github.com/tt-a1i/archify) a partir de una fuente JSON por idioma, en versión clara y oscura. Las fuentes y la regeneración están en [Fuentes del diagrama](../diagrams/README.es.md).

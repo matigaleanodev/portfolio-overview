@@ -6,7 +6,10 @@ System documentation for [matiasgaleano.dev](https://matiasgaleano.dev): my pers
 
 [Site](https://matiasgaleano.dev) · [Blog](https://matiasgaleano.dev/blog) · [RSS](https://matiasgaleano.dev/rss.xml) · [Architecture](docs/architecture.md)
 
-[![matiasgaleano.dev system architecture](diagrams/portfolio-architecture.en.svg)](docs/architecture.md)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="diagrams/rendered/portfolio-architecture.en-dark.svg">
+  <img alt="matiasgaleano.dev system architecture" src="diagrams/rendered/portfolio-architecture.en-light.svg">
+</picture>
 
 ## What it does
 
