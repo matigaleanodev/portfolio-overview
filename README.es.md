@@ -1,4 +1,4 @@
-# Portfolio Platform
+# Portfolio · Visión general
 
 [English](README.md)
 
