@@ -1,0 +1,103 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1240" height="800" viewBox="0 0 1240 800" role="img" aria-labelledby="title desc">
+<title id="title">matiasgaleano.dev · Arquitectura del sistema</title>
+<desc id="desc">Conservados fuera del recorrido activo: portfolio-api (NestJS) y portfolio-cloud (AWS SAM).</desc>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#5B5F8F"/></marker></defs>
+<rect width="1240" height="800" rx="20" fill="#F3F4F7"/>
+<text x="40" y="54" font-family="'IBM Plex Sans', 'Segoe UI', Arial, sans-serif" font-size="26" font-weight="600" letter-spacing="-0.5" fill="#1F2937">matiasgaleano.dev</text>
+<text x="285.2" y="54" font-family="'IBM Plex Sans', 'Segoe UI', Arial, sans-serif" font-size="18" fill="#4B5563">Arquitectura del sistema</text>
+<rect x="40" y="68" width="56" height="4" rx="2" fill="#5B5F8F"/>
+<rect x="40" y="148" width="230" height="74" rx="10" fill="#FCFCFE" stroke="#C8CCD7" stroke-width="1.5"/>
+<text x="56" y="178" font-family="'IBM Plex Sans', 'Segoe UI', Arial, sans-serif" font-size="16" font-weight="600" fill="#1F2937">Navegador</text>
+<text x="56" y="200" font-family="'IBM Plex Sans', 'Segoe UI', Arial, sans-serif" font-size="13" fill="#4B5563">matiasgaleano.dev</text>
+<rect x="40" y="300" width="230" height="110" rx="10" fill="#FCFCFE" stroke="#C8CCD7" stroke-width="1.5"/>
+<text x="56" y="330" font-family="'IBM Plex Sans', 'Segoe UI', Arial, sans-serif" font-size="16" font-weight="600" fill="#1F2937">Firebase Hosting</text>
+<text x="56" y="352" font-family="'IBM Plex Sans', 'Segoe UI', Arial, sans-serif" font-size="13" fill="#4B5563">Sitio Angular prerenderizado</text>
+<text x="56" y="371" font-family="'IBM Plex Sans', 'Segoe UI', Arial, sans-serif" font-size="13" fill="#4B5563">blog, RSS y sitemaps</text>
+<rect x="183.39999999999998" y="376" width="74.60000000000001" height="22" rx="11" fill="#E4E5F1"/>
+<text x="220.7" y="391" text-anchor="middle" font-family="'IBM Plex Mono', Consolas, 'Courier New', monospace" font-size="11.5" fill="#5B5F8F">portfolio</text>
+<rect x="40" y="560" width="230" height="110" rx="10" fill="#FCFCFE" stroke="#C8CCD7" stroke-width="1.5"/>
+<text x="56" y="590" font-family="'IBM Plex Sans', 'Segoe UI', Arial, sans-serif" font-size="16" font-weight="600" fill="#1F2937">GitHub Actions</text>
+<text x="56" y="612" font-family="'IBM Plex Sans', 'Segoe UI', Arial, sans-serif" font-size="13" fill="#4B5563">Build, deploy y publicación</text>
+<text x="56" y="631" font-family="'IBM Plex Sans', 'Segoe UI', Arial, sans-serif" font-size="13" fill="#4B5563">programada diaria</text>
+<rect x="183.39999999999998" y="636" width="74.60000000000001" height="22" rx="11" fill="#E4E5F1"/>
+<text x="220.7" y="651" text-anchor="middle" font-family="'IBM Plex Mono', Consolas, 'Courier New', monospace" font-size="11.5" fill="#5B5F8F">portfolio</text>
+<path d="M155 222 L155 296" fill="none" stroke="#5B5F8F" stroke-width="1.75" marker-end="url(#arrow)"/>
+<rect x="123.85" y="251" width="62.300000000000004" height="20" rx="10" fill="#FCFCFE" stroke="#C8CCD7"/>
+<text x="155.0" y="265" text-anchor="middle" font-family="'IBM Plex Sans', 'Segoe UI', Arial, sans-serif" font-size="12" fill="#1F2937">páginas</text>
+<path d="M155 560 L155 414" fill="none" stroke="#5B5F8F" stroke-width="1.75" marker-end="url(#arrow)"/>
+<rect x="127.3" y="479" width="55.400000000000006" height="20" rx="10" fill="#FCFCFE" stroke="#C8CCD7"/>
+<text x="155.0" y="493" text-anchor="middle" font-family="'IBM Plex Sans', 'Segoe UI', Arial, sans-serif" font-size="12" fill="#1F2937">deploy</text>
+<rect x="330" y="100" width="520" height="270" rx="16" fill="#E8EAF0" stroke="#C8CCD7" stroke-width="1" stroke-dasharray="5 5"/>
+<text x="350" y="128" font-family="'IBM Plex Sans', 'Segoe UI', Arial, sans-serif" font-size="12" font-weight="600" letter-spacing="1.2" fill="#5B5F8F">API PÚBLICA</text>
+<text x="830" y="128" text-anchor="end" font-family="'IBM Plex Mono', Consolas, 'Courier New', monospace" font-size="12" fill="#4B5563">portfolio-api-cloud</text>
+<rect x="352" y="148" width="228" height="74" rx="10" fill="#FCFCFE" stroke="#C8CCD7" stroke-width="1.5"/>
+<text x="368" y="178" font-family="'IBM Plex Sans', 'Segoe UI', Arial, sans-serif" font-size="16" font-weight="600" fill="#1F2937">Cloudflare</text>
+<text x="368" y="200" font-family="'IBM Plex Sans', 'Segoe UI', Arial, sans-serif" font-size="13" fill="#4B5563">api.matiasgaleano.dev</text>
+<rect x="602" y="148" width="228" height="74" rx="10" fill="#FCFCFE" stroke="#C8CCD7" stroke-width="1.5"/>
+<text x="618" y="178" font-family="'IBM Plex Sans', 'Segoe UI', Arial, sans-serif" font-size="16" font-weight="600" fill="#1F2937">API Gateway</text>
+<text x="618" y="200" font-family="'IBM Plex Sans', 'Segoe UI', Arial, sans-serif" font-size="13" fill="#4B5563">HTTP API</text>
+<path d="M580 185 L598 185" fill="none" stroke="#5B5F8F" stroke-width="1.75" marker-end="url(#arrow)"/>
+<rect x="352" y="270" width="228" height="86" rx="10" fill="#FCFCFE" stroke="#5B5F8F" stroke-width="1.5"/>
+<rect x="352" y="278" width="4" height="70" rx="2" fill="#5B5F8F"/>
+<text x="370" y="300" font-family="'IBM Plex Mono', Consolas, 'Courier New', monospace" font-size="15" font-weight="600" fill="#1F2937">api</text>
+<text x="370" y="322" font-family="'IBM Plex Sans', 'Segoe UI', Arial, sans-serif" font-size="13" fill="#4B5563">salud · contacto</text>
+<text x="370" y="341" font-family="'IBM Plex Sans', 'Segoe UI', Arial, sans-serif" font-size="13" fill="#4B5563">suscripciones</text>
+<rect x="602" y="270" width="228" height="86" rx="10" fill="#FCFCFE" stroke="#5B5F8F" stroke-width="1.5"/>
+<rect x="602" y="278" width="4" height="70" rx="2" fill="#5B5F8F"/>
+<text x="620" y="300" font-family="'IBM Plex Mono', Consolas, 'Courier New', monospace" font-size="15" font-weight="600" fill="#1F2937">chat</text>
+<text x="620" y="322" font-family="'IBM Plex Sans', 'Segoe UI', Arial, sans-serif" font-size="13" fill="#4B5563">preguntas sugeridas</text>
+<text x="620" y="341" font-family="'IBM Plex Sans', 'Segoe UI', Arial, sans-serif" font-size="13" fill="#4B5563">respuestas</text>
+<path d="M716 222 L716 266" fill="none" stroke="#5B5F8F" stroke-width="1.75" marker-end="url(#arrow)"/>
+<path d="M716 246 L466 246 L466 266" fill="none" stroke="#5B5F8F" stroke-width="1.75" marker-end="url(#arrow)"/>
+<path d="M270 185 L348 185" fill="none" stroke="#5B5F8F" stroke-width="1.75" marker-end="url(#arrow)"/>
+<text x="309" y="176" text-anchor="middle" font-family="'IBM Plex Sans', 'Segoe UI', Arial, sans-serif" font-size="12" fill="#4B5563">HTTPS</text>
+<rect x="330" y="396" width="520" height="320" rx="16" fill="#E8EAF0" stroke="#C8CCD7" stroke-width="1" stroke-dasharray="5 5"/>
+<text x="350" y="424" font-family="'IBM Plex Sans', 'Segoe UI', Arial, sans-serif" font-size="12" font-weight="600" letter-spacing="1.2" fill="#5B5F8F">PUBLICACIÓN EDITORIAL</text>
+<text x="830" y="424" text-anchor="end" font-family="'IBM Plex Mono', Consolas, 'Courier New', monospace" font-size="12" fill="#4B5563">portfolio-api-cloud</text>
+<rect x="352" y="464" width="228" height="86" rx="10" fill="#FCFCFE" stroke="#5B5F8F" stroke-width="1.5"/>
+<rect x="352" y="472" width="4" height="70" rx="2" fill="#5B5F8F"/>
+<text x="370" y="494" font-family="'IBM Plex Mono', Consolas, 'Courier New', monospace" font-size="15" font-weight="600" fill="#1F2937">process-release</text>
+<text x="370" y="516" font-family="'IBM Plex Sans', 'Segoe UI', Arial, sans-serif" font-size="13" fill="#4B5563">posts nuevos del manifiesto</text>
+<rect x="602" y="464" width="228" height="86" rx="10" fill="#FCFCFE" stroke="#5B5F8F" stroke-width="1.5"/>
+<rect x="602" y="472" width="4" height="70" rx="2" fill="#5B5F8F"/>
+<text x="620" y="494" font-family="'IBM Plex Mono', Consolas, 'Courier New', monospace" font-size="15" font-weight="600" fill="#1F2937">publish-chat-knowledge</text>
+<text x="620" y="516" font-family="'IBM Plex Sans', 'Segoe UI', Arial, sans-serif" font-size="13" fill="#4B5563">conocimiento del chat a R2</text>
+<rect x="352" y="606" width="228" height="86" rx="10" fill="#FCFCFE" stroke="#5B5F8F" stroke-width="1.5"/>
+<rect x="352" y="614" width="4" height="70" rx="2" fill="#5B5F8F"/>
+<text x="370" y="636" font-family="'IBM Plex Mono', Consolas, 'Courier New', monospace" font-size="15" font-weight="600" fill="#1F2937">generate-og</text>
+<text x="370" y="658" font-family="'IBM Plex Sans', 'Segoe UI', Arial, sans-serif" font-size="13" fill="#4B5563">imágenes Open Graph</text>
+<rect x="602" y="606" width="228" height="86" rx="10" fill="#FCFCFE" stroke="#5B5F8F" stroke-width="1.5"/>
+<rect x="602" y="614" width="4" height="70" rx="2" fill="#5B5F8F"/>
+<text x="620" y="636" font-family="'IBM Plex Mono', Consolas, 'Courier New', monospace" font-size="15" font-weight="600" fill="#1F2937">notify-post</text>
+<text x="620" y="658" font-family="'IBM Plex Sans', 'Segoe UI', Arial, sans-serif" font-size="13" fill="#4B5563">correos a suscriptores</text>
+<path d="M420 550 L420 602" fill="none" stroke="#5B5F8F" stroke-width="1.75" marker-end="url(#arrow)"/>
+<path d="M520 550 L520 578 L716 578 L716 602" fill="none" stroke="#5B5F8F" stroke-width="1.75" marker-end="url(#arrow)"/>
+<path d="M270 615 L304 615 L304 507 L348 507" fill="none" stroke="#5B5F8F" stroke-width="1.75" marker-end="url(#arrow)"/>
+<path d="M304 507 L304 446 L590 446 L590 507 L598 507" fill="none" stroke="#5B5F8F" stroke-width="1.75" marker-end="url(#arrow)"/>
+<text x="292" y="598" text-anchor="start" font-family="'IBM Plex Sans', 'Segoe UI', Arial, sans-serif" font-size="12" fill="#4B5563" transform="rotate(-90 292 598)">invoca</text>
+<rect x="880" y="100" width="320" height="616" rx="16" fill="#E8EAF0" stroke="#C8CCD7" stroke-width="1" stroke-dasharray="5 5"/>
+<text x="900" y="128" font-family="'IBM Plex Sans', 'Segoe UI', Arial, sans-serif" font-size="12" font-weight="600" letter-spacing="1.2" fill="#5B5F8F">DATOS Y SERVICIOS</text>
+<rect x="898" y="148" width="284" height="74" rx="10" fill="#FCFCFE" stroke="#C8CCD7" stroke-width="1.5"/>
+<text x="914" y="178" font-family="'IBM Plex Sans', 'Segoe UI', Arial, sans-serif" font-size="16" font-weight="600" fill="#1F2937">OpenAI</text>
+<text x="914" y="200" font-family="'IBM Plex Sans', 'Segoe UI', Arial, sans-serif" font-size="13" fill="#4B5563">respuestas del chat</text>
+<rect x="898" y="248" width="284" height="96" rx="10" fill="#FCFCFE" stroke="#C8CCD7" stroke-width="1.5"/>
+<text x="914" y="278" font-family="'IBM Plex Sans', 'Segoe UI', Arial, sans-serif" font-size="16" font-weight="600" fill="#1F2937">DynamoDB</text>
+<text x="914" y="300" font-family="'IBM Plex Sans', 'Segoe UI', Arial, sans-serif" font-size="13" fill="#4B5563">cuotas y presupuesto de IA</text>
+<text x="914" y="319" font-family="'IBM Plex Sans', 'Segoe UI', Arial, sans-serif" font-size="13" fill="#4B5563">registro de envíos</text>
+<rect x="898" y="370" width="284" height="74" rx="10" fill="#FCFCFE" stroke="#C8CCD7" stroke-width="1.5"/>
+<text x="914" y="400" font-family="'IBM Plex Sans', 'Segoe UI', Arial, sans-serif" font-size="16" font-weight="600" fill="#1F2937">SSM Parameter Store</text>
+<text x="914" y="422" font-family="'IBM Plex Sans', 'Segoe UI', Arial, sans-serif" font-size="13" fill="#4B5563">configuración sensible del runtime</text>
+<rect x="898" y="470" width="284" height="96" rx="10" fill="#FCFCFE" stroke="#C8CCD7" stroke-width="1.5"/>
+<text x="914" y="500" font-family="'IBM Plex Sans', 'Segoe UI', Arial, sans-serif" font-size="16" font-weight="600" fill="#1F2937">Cloudflare R2</text>
+<text x="914" y="522" font-family="'IBM Plex Sans', 'Segoe UI', Arial, sans-serif" font-size="13" fill="#4B5563">media: OG, conocimiento, estado</text>
+<text x="914" y="541" font-family="'IBM Plex Sans', 'Segoe UI', Arial, sans-serif" font-size="13" fill="#4B5563">suscriptores: bucket privado</text>
+<rect x="898" y="592" width="284" height="74" rx="10" fill="#FCFCFE" stroke="#C8CCD7" stroke-width="1.5"/>
+<text x="914" y="622" font-family="'IBM Plex Sans', 'Segoe UI', Arial, sans-serif" font-size="16" font-weight="600" fill="#1F2937">Resend</text>
+<text x="914" y="644" font-family="'IBM Plex Sans', 'Segoe UI', Arial, sans-serif" font-size="13" fill="#4B5563">contacto y avisos de posts</text>
+<path d="M850 235 L876 235" fill="none" stroke="#5B5F8F" stroke-width="1.75" marker-end="url(#arrow)"/>
+<path d="M850 556 L876 556" fill="none" stroke="#5B5F8F" stroke-width="1.75" marker-end="url(#arrow)"/>
+<rect x="40" y="740" width="16" height="16" rx="3" fill="#FCFCFE" stroke="#5B5F8F" stroke-width="1.5"/>
+<rect x="40" y="742" width="3" height="12" rx="1" fill="#5B5F8F"/>
+<text x="62" y="752" font-family="'IBM Plex Sans', 'Segoe UI', Arial, sans-serif" font-size="13" fill="#4B5563">Función AWS Lambda</text>
+<text x="40" y="776" font-family="'IBM Plex Sans', 'Segoe UI', Arial, sans-serif" font-size="13" fill="#4B5563">Conservados fuera del recorrido activo: portfolio-api (NestJS) y portfolio-cloud (AWS SAM).</text>
+</svg>

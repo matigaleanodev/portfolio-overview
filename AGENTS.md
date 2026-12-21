@@ -7,19 +7,17 @@ Si existe un workspace con AGENTS.md en los directorios padre, leerlo explícita
 ## Alcance y fuentes
 
 - Repositorio de documentación de arquitectura; no contiene el runtime del producto.
-- README presenta límites y repositorios participantes; docs/ desarrolla overview y arquitectura.
-- diagrams/ contiene material visual y referencias a sus fuentes.
+- README presenta el producto, sus funcionalidades y los repositorios; docs/architecture desarrolla componentes, flujos e infraestructura.
+- diagrams/ contiene el diagrama en SVG, uno por idioma; cada SVG es su propia fuente editable.
 - Confirmar contratos en los repositorios de implementación antes de cambiar relaciones.
-- La especificación del diagrama enlazado en el README vive en diagrams/.
 - Conservar nombres de componentes y límites de ownership coherentes con código.
 
 ## Edición y verificación
 
 - Mantener alineadas las versiones inglés/español de documentación técnica.
 - Verificar enlaces Markdown locales después de mover o renombrar archivos.
-- Mantener especificación, HTML, PNG y manifest juntos cuando corresponda regenerar.
-- No regenerar diagramas por una edición de texto que no modifica su contenido.
-- No hay build/test de aplicación: usar las herramientas reales indicadas en diagrams/README.
+- Mantener alineados los dos SVG cuando cambie un componente o una relación.
+- No hay build/test de aplicación: verificar enlaces y el render de los SVG en GitHub.
 
 ## Restricciones
 
