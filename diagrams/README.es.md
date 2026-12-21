@@ -16,4 +16,4 @@ archify validate architecture portfolio-architecture.es.architecture.json --qual
 archify export-svg architecture portfolio-architecture.es.architecture.json rendered/portfolio-architecture.es --theme both --quality showcase
 ```
 
-Repetí con la fuente `en`. Antes de regenerar, contrastá las relaciones con las [fuentes técnicas](../docs/architecture.es.md). Los SVG generados incluyen los avisos de licencia de Archify.
+Repetí con la fuente `en`. Antes de regenerar, contrastá las relaciones con las [fuentes técnicas](../docs/architecture.es.md). Los SVG generados incluyen los avisos de licencia de Archify. Los visores interactivos están publicados en [matiasgaleano.dev/architecture/portfolio/es](https://matiasgaleano.dev/architecture/portfolio/es) y [matiasgaleano.dev/architecture/portfolio/en](https://matiasgaleano.dev/architecture/portfolio/en).

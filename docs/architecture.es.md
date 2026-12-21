@@ -4,10 +4,12 @@
 
 matiasgaleano.dev es un sitio static-first. Las páginas, los posts y las fichas de proyectos se generan en el build y se sirven como archivos estáticos. Una API serverless en AWS atiende lo que necesita servidor: contacto, chat y suscripciones. Las funciones editoriales corren después de cada publicación.
 
+<a href="https://matiasgaleano.dev/architecture/portfolio/es">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="../diagrams/rendered/portfolio-architecture.es-dark.svg">
   <img alt="Arquitectura del sistema de matiasgaleano.dev" src="../diagrams/rendered/portfolio-architecture.es-light.svg">
 </picture>
+</a>
 
 ## Componentes
 

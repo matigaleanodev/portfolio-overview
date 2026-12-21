@@ -6,10 +6,12 @@ System documentation for [matiasgaleano.dev](https://matiasgaleano.dev): my pers
 
 [Site](https://matiasgaleano.dev) · [Blog](https://matiasgaleano.dev/blog) · [RSS](https://matiasgaleano.dev/rss.xml) · [Architecture](docs/architecture.md)
 
+<a href="https://matiasgaleano.dev/architecture/portfolio/en">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="diagrams/rendered/portfolio-architecture.en-dark.svg">
   <img alt="matiasgaleano.dev system architecture" src="diagrams/rendered/portfolio-architecture.en-light.svg">
 </picture>
+</a>
 
 ## What it does
 

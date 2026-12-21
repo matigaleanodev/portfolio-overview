@@ -16,4 +16,4 @@ archify validate architecture portfolio-architecture.en.architecture.json --qual
 archify export-svg architecture portfolio-architecture.en.architecture.json rendered/portfolio-architecture.en --theme both --quality showcase
 ```
 
-Repeat with the `es` source. Check the relationships against the [technical sources](../docs/architecture.md) before regenerating. The rendered SVG files include Archify's license notices.
+Repeat with the `es` source. Check the relationships against the [technical sources](../docs/architecture.md) before regenerating. The rendered SVG files include Archify's license notices. The interactive viewers are published at [matiasgaleano.dev/architecture/portfolio/en](https://matiasgaleano.dev/architecture/portfolio/en) and [matiasgaleano.dev/architecture/portfolio/es](https://matiasgaleano.dev/architecture/portfolio/es).
